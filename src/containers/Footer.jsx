@@ -1,5 +1,6 @@
 import styled from 'styled-components';
 import Share from '../components/Share';
+import DongDongPark from '../components/DongDongPark';
 const StyledWrapper = styled.footer`
   display: flex;
   justify-content: space-between;
@@ -14,6 +15,12 @@ const StyledWrapper = styled.footer`
     a {
       padding: 0 0.4rem;
     }
+    .ddp {
+      margin-right: 0.6rem;
+      a {
+        padding: 0;
+      }
+    }
   }
 `;
 export default function Header() {
@@ -21,6 +28,7 @@ export default function Header() {
     <StyledWrapper>
       <Share />
       <p className="copyright">
+        <DongDongPark lang="zh" className="ddp" />
         © Created By
         <a href="https://yangerxiao.com/" target="_blank" rel="noopener noreferrer">
           Tristan
